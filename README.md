@@ -3,21 +3,31 @@
 </div>
 
 <div align="center">
+  <p><code>CREATIVE CODE&nbsp; / &nbsp;WEB + MOBILE&nbsp; / &nbsp;BENIN</code></p>
   <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&size=16&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=580&lines=Creative+Developer;Web+%26+Mobile+Developer;Interfaces+with+intent" alt="Creative Developer · Web & Mobile Developer · Interfaces with intent" />
+  <p>
+    <strong>Je transforme des idées en interfaces,<br />et des interfaces en expériences.</strong><br />
+    <sub>Frontend par vocation. Fullstack par pratique.</sub>
+  </p>
+  <br />
+  <p>
+    <a href="https://sadias.me">
+      <img src="https://img.shields.io/badge/%E2%86%97_PORTFOLIO-FF6B00?style=for-the-badge&labelColor=08090D" alt="Portfolio" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/Sadias061">
+      <img src="https://img.shields.io/badge/%E2%86%97_GITHUB-171A21?style=for-the-badge&logo=github&logoColor=F1F1F1" alt="GitHub" />
+    </a>
+    &nbsp;
+    <a href="https://www.linkedin.com/in/esdras-agnawale-sadias">
+      <img src="https://img.shields.io/badge/%E2%86%97_LINKEDIN-00D9FF?style=for-the-badge&logo=linkedin&logoColor=08090D" alt="LinkedIn" />
+    </a>
+    &nbsp;
+    <a href="https://wa.me/2290190705060">
+      <img src="https://img.shields.io/badge/%E2%86%97_WHATSAPP-171A21?style=for-the-badge&logo=whatsapp&logoColor=00D9FF" alt="WhatsApp" />
+    </a>
+  </p>
 </div>
-
-<p align="center">
-  <strong>Je transforme des idées en interfaces, et des interfaces en expériences.</strong><br />
-  Frontend par vocation, fullstack par pratique.
-</p>
-
-<p align="center">
-  <a href="https://sadias.me">PORTFOLIO ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Sadias061">GITHUB ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/esdras-agnawale-sadias">LINKEDIN ↗</a>
-</p>
 
 ---
 
