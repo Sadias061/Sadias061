@@ -60,32 +60,36 @@ Conception de parcours et d’interfaces où lisibilité, usage et intention vis
 ## 04 / PROJETS SÉLECTIONNÉS
 
 ### `01` — Sadias Dev · Portfolio
-Mon portfolio personnel, publié avec GitHub Pages et disponible en français et en anglais.
+Mon portfolio personnel, publié sur vercel et disponible en français et en anglais.
+[Voir le portfolio ↗](https://sadias.me/) · [Voir le dépôt ↗](https://github.com/Sadias061/sadiasdev)
+
 
 **HTML** · **CSS** · **JavaScript**
 
-[Voir le site ↗](https://sadias.me/) · [Voir le dépôt ↗](https://github.com/Sadias061/Sadias061.github.io)
+[Voir le site ↗](https://sadias.me/)
 
-### `02` — Sylace Commerce
-Projet e-commerce publié sous le dépôt `sylace-commerce`.
+
+
+### `02` — E-learning space
+Projet e-learning publié sous le dépôt `e-learning`, est une plateforme de vente de formation avec un espace apprenant et administrateur intégré
 
 **HTML** · **CSS** · **JavaScript**
 
-[Voir la démo ↗](https://sylaceshop.vercel.app/) · [Voir le dépôt ↗](https://github.com/Sadias061/sylace-commerce)
+[Voir la démo ↗](https://e-learning.sadias.me/) · [Voir le dépôt ↗](https://github.com/Sadias061/e-learning)
 
-### `03` — Gestage
-Dépôt public TypeScript. La description du projet et le lien de démonstration restent à renseigner.
 
-**TypeScript**
 
-[Voir le dépôt ↗](https://github.com/Sadias061/gestage)
+### `03` — AVA
+Site vitrine d'une entreprise qui exerce dans le domaine de l'architecture et design. 
+[Voir la démo ↗](https://art.sadias.me/) · [Voir le dépôt ↗](https://github.com/Sadias061/architecture)
 
-### `04` — Symrecipe
-Dépôt public PHP. La description du projet et le lien de démonstration restent à renseigner.
 
-**PHP** · **JavaScript** · **Twig**
+### `04` — IT EXPERTS AFRICA
+It experts, est une entreprise qui propose plusieurs services dans plusieurs domain
 
-[Voir le dépôt ↗](https://github.com/Sadias061/symrecipe)
+**HTML** - **CSS** - **JavaScript** - **TypeScript**
+
+[Voir le site ↗](https://itexpertsafrica.com/)
 
 ## 05 / GITHUB — DONNÉES EN DIRECT
 
@@ -117,10 +121,10 @@ Une idée à construire ou une collaboration à imaginer ?
 
 [**sadias.me ↗**](https://sadias.me/)
 
-[GitHub](https://github.com/Sadias061) · [LinkedIn](https://www.linkedin.com/in/esdras-agnawale-sadias) · [Email](mailto:agnawaleayantayoesdras@gmail.com)
+[GitHub](https://github.com/Sadias061) - [LinkedIn](https://www.linkedin.com/in/esdras-agnawale-sadias) - [Email](mailto:agnawaleayantayoesdras@gmail.com) - [WhatsApp](https://wa.me/2290190705060?text=Bonjour%2C%20je%20souhaite%20vous%20contacter.)
 
 <p align="center">
   <br />
   <strong><code>DESIGN WITH INTENT · BUILD WITH CURIOSITY</code></strong><br />
-  <sub>Esdras A. AGNAWALE · Bénin</sub>
+  <sub>Esdras A. AGNAWALE</sub>
 </p>
