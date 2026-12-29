@@ -136,17 +136,7 @@ Les cartes ci-dessous sont générées à la demande par des services externes ;
   <img src="https://streak-stats.demolab.com?user=Sadias061&hide_border=true&background=171A21&ring=FF6B00&fire=00D9FF&currStreakLabel=FF6B00&sideLabels=F1F1F1&dates=F1F1F1&currStreakNum=F1F1F1&sideNums=00D9FF&stroke=171A21" alt="Série de contributions GitHub" width="70%" />
 </p>
 
-## 06 / EN COURS
-
-> **Projets** · `[À renseigner]`
->
-> **Technologies explorées** · `[À renseigner]`
->
-> **Compétences en développement** · `[À renseigner]`
->
-> **Objectif technique** · `[À renseigner]`
-
-## 07 / CONTACT
+## 06 / CONTACT
 
 Une idée à construire ou une collaboration à imaginer ?
 
