@@ -12,19 +12,19 @@
   <br />
   <p>
     <a href="https://sadias.me">
-      <img src="https://img.shields.io/badge/%E2%86%97_PORTFOLIO-FF6B00?style=for-the-badge&labelColor=08090D" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/%E2%86%97%20PORTFOLIO-FF6B00?style=for-the-badge&labelColor=08090D" alt="Portfolio" />
     </a>
     &nbsp;
     <a href="https://github.com/Sadias061">
-      <img src="https://img.shields.io/badge/%E2%86%97_GITHUB-171A21?style=for-the-badge&logo=github&logoColor=F1F1F1" alt="GitHub" />
+      <img src="https://img.shields.io/badge/%E2%86%97%20GITHUB-171A21?style=for-the-badge&logo=github&logoColor=F1F1F1" alt="GitHub" />
     </a>
     &nbsp;
     <a href="https://www.linkedin.com/in/esdras-agnawale-sadias">
-      <img src="https://img.shields.io/badge/%E2%86%97_LINKEDIN-00D9FF?style=for-the-badge&logo=linkedin&logoColor=08090D" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/%E2%86%97%20LINKEDIN-00D9FF?style=for-the-badge&logo=linkedin&logoColor=08090D" alt="LinkedIn" />
     </a>
     &nbsp;
     <a href="https://wa.me/2290190705060">
-      <img src="https://img.shields.io/badge/%E2%86%97_WHATSAPP-171A21?style=for-the-badge&logo=whatsapp&logoColor=00D9FF" alt="WhatsApp" />
+      <img src="https://img.shields.io/badge/%E2%86%97%20WHATSAPP-171A21?style=for-the-badge&logo=whatsapp&logoColor=00D9FF" alt="WhatsApp" />
     </a>
   </p>
 </div>
