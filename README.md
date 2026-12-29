@@ -4,31 +4,33 @@
 
 <div align="center">
   <p><code>DEVELOPPEUR WEB & MOBILE</code></p>
+
   <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&size=16&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=580&lines=Creative+Developer;Web+%26+Mobile+Developer;Interfaces+with+intent" alt="Creative Developer · Web & Mobile Developer · Interfaces with intent" />
+
   <p>
     <strong>Je transforme des idées en interfaces,<br />et des interfaces en expériences.</strong><br />
     <sub>Frontend par vocation. Fullstack par pratique.</sub>
   </p>
+
   <br />
- <div align="center">
 
-  <a href="https://sadias.me">
-    <img src="https://img.shields.io/badge/%E2%86%97%20PORTFOLIO-FF6B00?style=for-the-badge&labelColor=08090D" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Sadias061">
-    <img src="https://img.shields.io/badge/%E2%86%97%20GITHUB-171A21?style=for-the-badge&logo=github&logoColor=F1F1F1" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/esdras-agnawale-sadias">
-    <img src="https://img.shields.io/badge/%E2%86%97%20LINKEDIN-00D9FF?style=for-the-badge&logo=linkedin&logoColor=0072B1" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://wa.me/2290190705060">
-    <img src="https://img.shields.io/badge/%E2%86%97%20WHATSAPP-171A21?style=for-the-badge&logo=whatsapp&logoColor=00D9FF" alt="WhatsApp" />
-  </a>
-
-</div>
+  <div align="center">
+    <a href="https://sadias.me">
+      <img src="https://img.shields.io/badge/%E2%86%97%20PORTFOLIO-FF6B00?style=for-the-badge&labelColor=08090D" alt="Portfolio" />
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://github.com/Sadias061">
+      <img src="https://img.shields.io/badge/%E2%86%97%20GITHUB-171A21?style=for-the-badge&logo=github&logoColor=F1F1F1" alt="GitHub" />
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://www.linkedin.com/in/esdras-agnawale-sadias">
+      <img src="https://img.shields.io/badge/%E2%86%97%20LINKEDIN-00D9FF?style=for-the-badge&logo=linkedin&logoColor=0072B1" alt="LinkedIn" />
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://wa.me/2290190705060">
+      <img src="https://img.shields.io/badge/%E2%86%97%20WHATSAPP-171A21?style=for-the-badge&logo=whatsapp&logoColor=00D9FF" alt="WhatsApp" />
+    </a>
+  </div>
 </div>
 
 ---
@@ -105,12 +107,12 @@ Les technologies ci-dessous représentent mon environnement de travail — pas u
 
 ## 04 / PROJETS SÉLECTIONNÉS
 
-| Projet | Ce qu’il fait | Stack |
-| :--- | :--- | :--- |
-| [**Sadias Dev** ↗](https://sadias.me/) | Portfolio personnel bilingue, conçu pour présenter mes projets et mon parcours. | HTML · CSS · JavaScript · TypeScript |
-| [**E-learning space** ↗](https://e-learning.sadias.me/) | Plateforme de vente de formations avec espace apprenant et administration intégrés. | Next.js · TypeScript · Supabase |
-| [**AVA** ↗](https://art.sadias.me/) | Site vitrine pour une entreprise spécialisée dans l’architecture et le design. | HTML · CSS · JavaScript · TypeScript |
-| [**IT Experts Africa** ↗](https://itexpertsafrica.com/) | Présentation des services et expertises d’une entreprise technologique. | HTML · CSS · JavaScript · PHP |
+| Projet                                                   | Ce qu’il fait                                                                       | Stack                                |
+| :------------------------------------------------------- | :---------------------------------------------------------------------------------- | :----------------------------------- |
+| [**Sadias Dev** ↗](https://sadias.me/)                  | Portfolio personnel bilingue, conçu pour présenter mes projets et mon parcours.     | HTML · CSS · JavaScript · TypeScript |
+| [**E-learning space** ↗](https://e-learning.sadias.me/) | Plateforme de vente de formations avec espace apprenant et administration intégrés. | Next.js · TypeScript · Supabase      |
+| [**AVA** ↗](https://art.sadias.me/)                     | Site vitrine pour une entreprise spécialisée dans l’architecture et le design.      | HTML · CSS · JavaScript · TypeScript |
+| [**IT Experts Africa** ↗](https://itexpertsafrica.com/) | Présentation des services et expertises d’une entreprise technologique.             | HTML · CSS · JavaScript · PHP        |
 
 <br />
 
@@ -134,15 +136,14 @@ Les cartes ci-dessous sont générées à la demande par des services externes ;
   <img src="https://streak-stats.demolab.com?user=Sadias061&hide_border=true&background=171A21&ring=FF6B00&fire=00D9FF&currStreakLabel=FF6B00&sideLabels=F1F1F1&dates=F1F1F1&currStreakNum=F1F1F1&sideNums=00D9FF&stroke=171A21" alt="Série de contributions GitHub" width="70%" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sadias061&bg_color=171A21&color=F1F1F1&line=FF6B00&point=00D9FF&area_color=171A21&hide_border=true" alt="Graphique de contributions GitHub" width="100%" />
-</p>
-
 ## 06 / EN COURS
 
-> **Projets** · `[À renseigner]`<br />
-> **Technologies explorées** · `[À renseigner]`<br />
-> **Compétences en développement** · `[À renseigner]`<br />
+> **Projets** · `[À renseigner]`
+>
+> **Technologies explorées** · `[À renseigner]`
+>
+> **Compétences en développement** · `[À renseigner]`
+>
 > **Objectif technique** · `[À renseigner]`
 
 ## 07 / CONTACT
