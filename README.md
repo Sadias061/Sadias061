@@ -10,23 +10,23 @@
     <sub>Frontend par vocation. Fullstack par pratique.</sub>
   </p>
   <br />
-  <div align="center">
+ <div align="center">
 
-<a href="https://sadias.me">
-  <img src="https://img.shields.io/badge/%E2%86%97%20PORTFOLIO-FF6B00?style=for-the-badge&labelColor=08090D" alt="Portfolio" />
-</a>
-&nbsp;
-<a href="https://github.com/Sadias061">
-  <img src="https://img.shields.io/badge/%E2%86%97%20GITHUB-171A21?style=for-the-badge&logo=github&logoColor=F1F1F1" alt="GitHub" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/esdras-agnawale-sadias">
-  <img src="https://img.shields.io/badge/%E2%86%97%20LINKEDIN-00D9FF?style=for-the-badge&logo=linkedin&logoColor=08090D" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://wa.me/2290190705060">
-  <img src="https://img.shields.io/badge/%E2%86%97%20WHATSAPP-171A21?style=for-the-badge&logo=whatsapp&logoColor=00D9FF" alt="WhatsApp" />
-</a>
+  <a href="https://sadias.me">
+    <img src="https://img.shields.io/badge/%E2%86%97%20PORTFOLIO-FF6B00?style=for-the-badge&labelColor=08090D" alt="Portfolio" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Sadias061">
+    <img src="https://img.shields.io/badge/%E2%86%97%20GITHUB-171A21?style=for-the-badge&logo=github&logoColor=F1F1F1" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/esdras-agnawale-sadias">
+    <img src="https://img.shields.io/badge/%E2%86%97%20LINKEDIN-00D9FF?style=for-the-badge&logo=linkedin&logoColor=0072B1" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://wa.me/2290190705060">
+    <img src="https://img.shields.io/badge/%E2%86%97%20WHATSAPP-171A21?style=for-the-badge&logo=whatsapp&logoColor=00D9FF" alt="WhatsApp" />
+  </a>
 
 </div>
 </div>
