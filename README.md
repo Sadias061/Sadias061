@@ -69,20 +69,39 @@ Les technologies ci-dessous représentent mon environnement de travail — pas u
 
 ## 03 / DOMAINES
 
-### 01 — Frontend development
-Des interfaces accessibles, responsives et attentives aux détails.
-
-### 02 — Applications web
-Des expériences web pensées pour répondre à des besoins concrets, du parcours utilisateur à l’interface.
-
-### 03 — Applications mobiles
-Des interfaces mobiles conçues pour rester intuitives et cohérentes en usage quotidien.
-
-### 04 — Backend development
-Une approche complémentaire côté serveur, APIs et logique applicative.
-
-### 05 — UI/UX design
-Conception de parcours et d’interfaces où lisibilité, usage et intention visuelle se rencontrent.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>01 / INTERFACES</sub>
+      <h3>Frontend development</h3>
+      <p>Des interfaces accessibles, responsives et soignées, du premier écran aux détails d’interaction.</p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>02 / PRODUITS</sub>
+      <h3>Applications web</h3>
+      <p>Des expériences web utiles, pensées autour des parcours réels et conçues pour évoluer.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>03 / MOBILE</sub>
+      <h3>Applications mobiles</h3>
+      <p>Des expériences fluides et intuitives, cohérentes avec les usages du quotidien.</p>
+    </td>
+    <td width="50%" valign="top">
+      <sub>04 / SERVEUR</sub>
+      <h3>Backend development</h3>
+      <p>Des APIs et une logique serveur fiables pour faire fonctionner les produits de bout en bout.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub>05 / EXPÉRIENCE</sub>
+      <h3>UI/UX design</h3>
+      <p>Des parcours clairs et des interfaces lisibles, guidés par les besoins et l’intention visuelle.</p>
+    </td>
+  </tr>
+</table>
 
 ## 04 / PROJETS SÉLECTIONNÉS
 
@@ -108,8 +127,7 @@ Conception de parcours et d’interfaces où lisibilité, usage et intention vis
 Les cartes ci-dessous sont générées à la demande par des services externes ; elles ne représentent pas des statistiques écrites à la main. Si une carte est indisponible, les contributions et dépôts restent consultables directement sur [mon profil GitHub](https://github.com/Sadias061).
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sadias061&show_icons=true&include_all_commits=true&hide_border=true&bg_color=171A21&title_color=FF6B00&text_color=F1F1F1&icon_color=00D9FF" alt="Statistiques GitHub de Sadias" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sadias061&layout=compact&hide_border=true&bg_color=171A21&title_color=FF6B00&text_color=F1F1F1&icon_color=00D9FF" alt="Langages les plus présents dans les dépôts de Sadias" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Sadias061&show_icons=true&include_all_commits=true&hide_border=true&bg_color=171A21&title_color=FF6B00&text_color=F1F1F1&icon_color=00D9FF" alt="Statistiques GitHub de Sadias" width="70%" />
 </p>
 
 <p align="center">
