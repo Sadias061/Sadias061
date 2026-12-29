@@ -43,14 +43,23 @@ Mon point d’ancrage est le **frontend** : construire des interfaces claires, u
 
 Les technologies ci-dessous représentent mon environnement de travail — pas une déclaration de maîtrise experte.
 
-**Frontend :** `HTML` · `CSS` · `JavaScript` · `TypeScript` · `React.js` · `Next.js` · `Tailwind CSS`
+**Frontend**
 
-**Mobile :** `React Native` · `Flutter`
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" height="48" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js et Tailwind CSS" />
 
-**Backend :** `PHP` · `Node.js` · `REST APIs`
+**Mobile**
 
-**Outils & workflow :**
-`Git` · `GitHub` · `Figma` · `VS Code` · `Cursor`
+<img src="https://skillicons.dev/icons?i=react,flutter" height="48" alt="React Native et Flutter" />
+
+**Backend & bases de données**
+
+<img src="https://skillicons.dev/icons?i=php,nodejs,mysql" height="48" alt="PHP, Node.js et MySQL" />
+
+**Outils & workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode" height="48" alt="Git, GitHub, Figma et VS Code" />
+
+**IA & automatisation** · OpenAI · Gemini · APIs LLM · n8n · Zapier
 
 ## 03 / DOMAINES
 
@@ -71,37 +80,22 @@ Conception de parcours et d’interfaces où lisibilité, usage et intention vis
 
 ## 04 / PROJETS SÉLECTIONNÉS
 
-### `01` — Sadias Dev · Portfolio
-Mon portfolio personnel, publié sur vercel et disponible en français et en anglais.
-[Voir le portfolio ↗](https://sadias.me/) · [Voir le dépôt ↗](https://github.com/Sadias061/sadiasdev)
+| Projet | Ce qu’il fait | Stack |
+| :--- | :--- | :--- |
+| [**Sadias Dev** ↗](https://sadias.me/) | Portfolio personnel bilingue, conçu pour présenter mes projets et mon parcours. | HTML · CSS · JavaScript · TypeScript |
+| [**E-learning space** ↗](https://e-learning.sadias.me/) | Plateforme de vente de formations avec espace apprenant et administration intégrés. | Next.js · TypeScript · Supabase |
+| [**AVA** ↗](https://art.sadias.me/) | Site vitrine pour une entreprise spécialisée dans l’architecture et le design. | HTML · CSS · JavaScript · TypeScript |
+| [**IT Experts Africa** ↗](https://itexpertsafrica.com/) | Présentation des services et expertises d’une entreprise technologique. | HTML · CSS · JavaScript · PHP |
 
+<br />
 
-**HTML** · **CSS** · **JavaScript**
-
-[Voir le site ↗](https://sadias.me/)
-
-
-
-### `02` — E-learning space
-Projet e-learning publié sous le dépôt `e-learning`, est une plateforme de vente de formation avec un espace apprenant et administrateur intégré
-
-**HTML** · **CSS** · **JavaScript**
-
-[Voir la démo ↗](https://e-learning.sadias.me/) · [Voir le dépôt ↗](https://github.com/Sadias061/e-learning)
-
-
-
-### `03` — AVA
-Site vitrine d'une entreprise qui exerce dans le domaine de l'architecture et design. 
-[Voir la démo ↗](https://art.sadias.me/) · [Voir le dépôt ↗](https://github.com/Sadias061/architecture)
-
-
-### `04` — IT EXPERTS AFRICA
-It experts, est une entreprise qui propose plusieurs services dans plusieurs domain
-
-**HTML** - **CSS** - **JavaScript** - **TypeScript**
-
-[Voir le site ↗](https://itexpertsafrica.com/)
+<div align="center">
+  <a href="https://github.com/Sadias061/sadiasdev">Dépôt portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Sadias061/e-learning">Dépôt e-learning</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Sadias061/architecture">Dépôt AVA</a>
+</div>
 
 ## 05 / GITHUB — DONNÉES EN DIRECT
 
