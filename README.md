@@ -53,13 +53,19 @@ Les technologies ci-dessous représentent mon environnement de travail — pas u
 
 **Backend & bases de données**
 
-<img src="https://skillicons.dev/icons?i=php,nodejs,mysql" height="48" alt="PHP, Node.js et MySQL" />
+<img src="https://skillicons.dev/icons?i=php,nodejs,symfony,nestjs,express,laravel,mysql,postgres,supabase" height="48" alt="PHP, Node.js, Symfony, Nest.js, Express.js, Laravel, MySQL, PostgreSQL et Supabase" />
+
+<code>REST APIs</code>
 
 **Outils & workflow**
 
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode" height="48" alt="Git, GitHub, Figma et VS Code" />
+<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,postman" height="48" alt="Git, GitHub, Figma, VS Code et Postman" />
 
-**IA & automatisation** · OpenAI · Gemini · APIs LLM · n8n · Zapier
+**IA & automatisation**
+
+<a href="https://n8n.io/"><img src="https://img.shields.io/badge/n8n-171A21?style=for-the-badge&logo=n8n&logoColor=EA4B71" alt="n8n" /></a>
+&nbsp;
+<a href="https://base44.com/"><img src="https://base44.com/favicon.ico" height="28" alt="Logo Base44" /> Base44</a>
 
 ## 03 / DOMAINES
 
